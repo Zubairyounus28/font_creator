@@ -1,0 +1,6 @@
+{
+  "name": "Handwriting Font Creator",
+  "description": "Convert your handwriting into a fully functional vector font file. Upload an image, refine glyphs with AI, test in a built-in document editor, and export as true TTF font.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
